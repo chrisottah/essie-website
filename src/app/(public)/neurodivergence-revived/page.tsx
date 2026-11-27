@@ -7,7 +7,7 @@ export default function ND() {
       <div className="grid md:grid-cols-2 gap-12 pb-6">
         <Placeholder label="Neurodivergence Revived logo / imagery" className="aspect-[16/10]" />
         <div className="prose-e"><p>Mission, programmes and ways to get involved will be summarised here.</p><p>Visitors who want the full organisational experience continue to the dedicated website.</p>
-          <a href="https://example.com" className="inline-block border border-moss-deep/60 text-moss-deep px-6 py-3 text-sm rounded-[2px] hover:bg-moss-soft">Visit Neurodivergence Revived ↗</a></div>
+          <a href="https://neurodivergencerevived.org/" target="_blank" rel="noopener noreferrer" className="inline-block border border-moss-deep/60 text-moss-deep px-6 py-3 text-sm rounded-[2px] hover:bg-moss-soft">Visit Neurodivergence Revived ↗</a></div>
       </div>
     </Container>
   );
