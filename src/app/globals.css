@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f6f3ec;
+  --color-paper-2: #efebe2;
+  --color-card: #fbfaf6;
+  --color-ink: #1d2420;
+  --color-ink-2: #46504a;
+  --color-ink-3: #7a847d;
+  --color-line: #dfdacd;
+  --color-moss: #4a6054;
+  --color-moss-deep: #2f4137;
+  --color-moss-soft: #e4eae4;
+  --color-clay: #a9633f;
+  --color-clay-soft: #f1e3d9;
+  --font-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; line-height: 1.65; }
+h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; letter-spacing: -0.01em; line-height: 1.15; color: var(--color-ink); }
+::selection { background: var(--color-moss-soft); }
+:focus-visible { outline: 2px solid var(--color-moss); outline-offset: 2px; }
+
+.eyebrow { font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-moss); font-weight: 600; }
+.rule { border-top: 1px solid var(--color-line); }
+.prose-e p { margin-bottom: 1.1em; color: var(--color-ink-2); max-width: 62ch; }
+.prose-e h2 { font-size: 1.8rem; margin: 1.6em 0 .6em; }
+.input { width: 100%; background: var(--color-card); border: 1px solid var(--color-line); border-radius: 2px; padding: .65rem .8rem; font: inherit; color: var(--color-ink); transition: border-color .15s; }
+.input:focus { border-color: var(--color-moss); outline: none; box-shadow: 0 0 0 3px var(--color-moss-soft); }
+textarea.input { min-height: 7rem; resize: vertical; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
